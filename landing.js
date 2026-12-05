@@ -120,8 +120,6 @@
 
   for (let y = thisYear; y >= 1920; y--) yearSel.append(opt(y, `${y}년`));
   for (let m = 1; m <= 12; m++) monthSel.append(opt(m, `${m}월`));
-  // 처음 고를 때 1990년 언저리가 보이게
-  yearSel.addEventListener('focus', () => { if (!yearSel.value) yearSel.value = ''; }, { once: true });
 
   function fillDays() {
     const keep = daySel.value;
