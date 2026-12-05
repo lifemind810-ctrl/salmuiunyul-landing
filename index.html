@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>삶의운율 | 사주명리로 읽는 내 삶의 흐름</title>
+<meta name="description" content="늦은 게 아니라 때가 다른 겁니다. 생년월일시와 고민을 남겨 주시면 삶의운율이 사주명리로 내 삶의 흐름을 풀어 드려요.">
+<meta name="theme-color" content="#0c1433">
+<meta property="og:type" content="website">
+<meta property="og:title" content="삶의운율 · 사주명리로 읽는 내 삶의 흐름">
+<meta property="og:description" content="늦은 게 아니라 때가 다른 겁니다. 내 사주 풀이 신청하기">
+<meta property="og:image" content="/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/hero.webp" as="image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Brush+Script&family=Hahmlet:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@900&text=%E5%BE%8B%E5%91%BD%E9%81%8B&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/landing.css">
+</head>
+<body>
+
+<!-- 상단 바 -->
+<header class="bar" id="bar">
+  <a class="logo logo--bar" href="#top" aria-label="삶의운율 처음으로">
+    <span class="logo__word"><b>삶의</b><b>운율</b></span><span class="seal" aria-hidden="true">律</span>
+  </a>
+  <a class="bar__cta" href="#apply">풀이 신청</a>
+</header>
+
+<main id="top">
+
+  <!-- 첫 화면 -->
+  <section class="hero" aria-label="삶의운율 소개">
+    <div class="hero__bg" aria-hidden="true"><img src="/assets/hero.webp" alt="" fetchpriority="high"></div>
+    <div class="hero__mist" aria-hidden="true"><i></i><i></i></div>
+    <canvas class="hero__stars" id="stars" aria-hidden="true"></canvas>
+
+    <div class="hero__inner">
+      <p class="hero__kicker" data-in="1">사주명리로 읽는 내 삶의 흐름</p>
+      <h1 class="logo logo--hero" data-in="2" aria-label="삶의운율">
+        <span class="logo__word"><b>삶의</b><b>운율</b></span><span class="seal" aria-hidden="true">律</span>
+      </h1>
+      <p class="hero__lead" data-in="3">늦은 게 아니라,<br><em>때가 다른 겁니다.</em></p>
+      <div class="hero__actions" data-in="4">
+        <a class="btn btn--gold" href="#apply"><span>내 사주 풀이 신청하기</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p class="hero__note">생년월일시와 고민만 남겨 주세요 · 1분이면 끝나요</p>
+      </div>
+    </div>
+
+    <a class="hero__scroll" href="#why" aria-label="아래로">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- 흐르는 띠 -->
+  <div class="ribbon" aria-hidden="true">
+    <div class="ribbon__track">
+      <span>타고난 성향</span><i>✦</i><span>재물의 흐름</span><i>✦</i><span>연애와 인연</span><i>✦</i><span>일과 직업</span><i>✦</i><span>건강과 체질</span><i>✦</i><span>대운의 흐름</span><i>✦</i>
+      <span>타고난 성향</span><i>✦</i><span>재물의 흐름</span><i>✦</i><span>연애와 인연</span><i>✦</i><span>일과 직업</span><i>✦</i><span>건강과 체질</span><i>✦</i><span>대운의 흐름</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- 공감 -->
+  <section class="sec why" id="why">
+    <p class="eyebrow reveal">혼자 꾹꾹 눌러 담은 마음</p>
+    <h2 class="title reveal">열심히 사는데,<br>왜 자꾸 <em>제자리</em>일까요?</h2>
+    <div class="worries" role="list">
+      <article class="worry reveal" role="listitem">
+        <span class="worry__icon" aria-hidden="true">💼</span>
+        <h3>일 · 진로</h3>
+        <p>지금 이 길이 맞는지, 옮겨야 할 때인지 헷갈릴 때</p>
+      </article>
+      <article class="worry reveal" role="listitem">
+        <span class="worry__icon" aria-hidden="true">🪙</span>
+        <h3>재물 · 사업</h3>
+        <p>쉬지 않고 일하는데 돈이 모이지 않을 때</p>
+      </article>
+      <article class="worry reveal" role="listitem">
+        <span class="worry__icon" aria-hidden="true">🌙</span>
+        <h3>연애 · 결혼</h3>
+        <p>이 인연이 맞는지, 언제쯤 좋은 사람을 만날지</p>
+      </article>
+      <article class="worry reveal" role="listitem">
+        <span class="worry__icon" aria-hidden="true">🏡</span>
+        <h3>가족 · 관계</h3>
+        <p>가까운 사람과 자꾸 엇갈리고 마음이 무거울 때</p>
+      </article>
+    </div>
+    <p class="why__answer reveal">당신 탓이 아니에요.<br><strong>내 삶의 흐름과 때</strong>를 아직 모를 뿐이에요.</p>
+  </section>
+
+  <!-- 무엇을 보나 -->
+  <section class="sec read">
+    <div class="read__photo reveal">
+      <img src="/assets/desk.webp" alt="한지 책과 붓, 찻잔이 놓인 따뜻한 책상" loading="lazy" width="900" height="1125">
+      <span class="read__stamp" aria-hidden="true">命<br>運</span>
+    </div>
+    <div class="read__body">
+      <p class="eyebrow reveal">삶의운율이 읽어 드리는 것</p>
+      <h2 class="title reveal">여덟 글자에 담긴<br><em>나의 흐름</em></h2>
+      <ol class="readlist">
+        <li class="reveal"><b>01</b><div><h3>타고난 기질</h3><p>사주 원국으로 보는 나의 성향과 강점</p></div></li>
+        <li class="reveal"><b>02</b><div><h3>대운과 올해의 흐름</h3><p>좋은 때와 조심할 때, 지금 내가 서 있는 자리</p></div></li>
+        <li class="reveal"><b>03</b><div><h3>재물 · 직업 · 인연 · 건강</h3><p>삶의 중요한 갈래마다 흐름을 짚어요</p></div></li>
+        <li class="reveal"><b>04</b><div><h3>적어 주신 고민에 대한 답</h3><p>남겨 주신 고민을 사주에 비추어 함께 살펴봐요</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 상담사 -->
+  <section class="sec reader">
+    <div class="reader__card reveal">
+      <div class="reader__seal" aria-hidden="true">律</div>
+      <p class="eyebrow">상담하는 사람</p>
+      <h2 class="reader__name">삶의운율</h2>
+      <ul class="reader__badges">
+        <li>명리심리상담사 1급</li>
+        <li>심리상담사 1급</li>
+      </ul>
+      <p class="reader__text">사주는 정해진 운명을 겁주는 도구가 아니라,<br>내 삶의 리듬을 알고 <em>때를 고르는 지도</em>라고 믿어요.<br>좋은 말만이 아니라, 지금 필요한 이야기를 따뜻하게 전해 드릴게요.</p>
+    </div>
+
+    <figure class="review reveal">
+      <blockquote>“답답한 마음에 상담을 신청했는데 친절하고 자세하게 설명해 주셔서 많은 도움이 되었습니다. 좋은 시간이었습니다:)”</blockquote>
+      <figcaption>당근에서 상담받으신 손님이 남겨 주신 실제 후기</figcaption>
+    </figure>
+  </section>
+
+  <!-- 진행 순서 -->
+  <section class="sec steps">
+    <p class="eyebrow reveal">이렇게 진행돼요</p>
+    <h2 class="title reveal">신청은 1분,<br>풀이는 <em>정성껏</em></h2>
+    <ol class="steplist">
+      <li class="reveal"><span>1</span><div><h3>신청서 작성</h3><p>생년월일시와 고민을 남겨 주세요</p></div></li>
+      <li class="reveal"><span>2</span><div><h3>연락처로 안내</h3><p>확인 후 남겨 주신 번호로 연락드려요</p></div></li>
+      <li class="reveal"><span>3</span><div><h3>풀이 전달</h3><p>사주명리로 읽은 내 삶의 흐름을 전해 드려요</p></div></li>
+    </ol>
+  </section>
+
+  <!-- 신청서 -->
+  <section class="apply" id="apply">
+    <div class="apply__head">
+      <p class="eyebrow reveal">사주 풀이 신청서</p>
+      <h2 class="title title--light reveal">나의 여덟 글자를<br><em>알려 주세요</em></h2>
+      <p class="apply__sub reveal">정확한 풀이를 위해 아는 만큼만 정확하게 적어 주세요.</p>
+    </div>
+
+    <form class="form reveal" id="form" novalidate>
+      <div class="field">
+        <label for="f-name">이름</label>
+        <input id="f-name" name="name" type="text" maxlength="30" autocomplete="name" placeholder="홍길동" required>
+        <p class="err" data-for="name"></p>
+      </div>
+
+      <div class="field">
+        <label for="f-phone">연락처</label>
+        <input id="f-phone" name="phone" type="tel" inputmode="numeric" maxlength="13" autocomplete="tel" placeholder="010-1234-5678" required>
+        <p class="err" data-for="phone"></p>
+      </div>
+
+      <div class="field">
+        <span class="label" id="l-gender">성별</span>
+        <div class="seg" role="radiogroup" aria-labelledby="l-gender">
+          <label><input type="radio" name="gender" value="female" required><span>여성</span></label>
+          <label><input type="radio" name="gender" value="male"><span>남성</span></label>
+        </div>
+        <p class="err" data-for="gender"></p>
+      </div>
+
+      <div class="field">
+        <span class="label" id="l-birth">생년월일</span>
+        <div class="seg seg--3" role="radiogroup" aria-label="양력 음력 선택">
+          <label><input type="radio" name="calendar" value="solar" checked><span>양력</span></label>
+          <label><input type="radio" name="calendar" value="lunar"><span>음력</span></label>
+          <label><input type="radio" name="calendar" value="leap"><span>음력 윤달</span></label>
+        </div>
+        <div class="birth" aria-labelledby="l-birth">
+          <div class="sel"><select id="f-year" name="year" aria-label="태어난 해" required><option value="">년</option></select></div>
+          <div class="sel"><select id="f-month" name="month" aria-label="태어난 달" required><option value="">월</option></select></div>
+          <div class="sel"><select id="f-day" name="day" aria-label="태어난 날" required><option value="">일</option></select></div>
+        </div>
+        <p class="err" data-for="birth"></p>
+      </div>
+
+      <div class="field">
+        <label for="f-time">태어난 시간</label>
+        <div class="sel">
+          <select id="f-time" name="birth_time">
+            <option value="unknown">모름</option>
+            <option value="ja">자시 · 밤 11:30 ~ 새벽 1:29</option>
+            <option value="chuk">축시 · 새벽 1:30 ~ 3:29</option>
+            <option value="in">인시 · 새벽 3:30 ~ 5:29</option>
+            <option value="myo">묘시 · 아침 5:30 ~ 7:29</option>
+            <option value="jin">진시 · 아침 7:30 ~ 9:29</option>
+            <option value="sa">사시 · 오전 9:30 ~ 11:29</option>
+            <option value="o">오시 · 낮 11:30 ~ 1:29</option>
+            <option value="mi">미시 · 오후 1:30 ~ 3:29</option>
+            <option value="sin">신시 · 오후 3:30 ~ 5:29</option>
+            <option value="yu">유시 · 저녁 5:30 ~ 7:29</option>
+            <option value="sul">술시 · 저녁 7:30 ~ 9:29</option>
+            <option value="hae">해시 · 밤 9:30 ~ 11:29</option>
+          </select>
+        </div>
+        <p class="hint">시간을 모르셔도 괜찮아요. 아시면 더 정확해져요.</p>
+      </div>
+
+      <div class="field">
+        <label for="f-concern">요즘 고민 <small>(선택)</small></label>
+        <textarea id="f-concern" name="concern" rows="5" maxlength="2000" placeholder="예) 이직을 고민 중인데 올해 움직여도 될까요? / 지금 만나는 사람과 잘 맞는지 궁금해요."></textarea>
+        <p class="count"><span id="count">0</span> / 2000</p>
+      </div>
+
+      <!-- 사람에게는 보이지 않는 칸 (자동 등록 막기) -->
+      <div class="hp" aria-hidden="true"><label>웹사이트<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+      <div class="agree">
+        <label class="check"><input type="checkbox" id="f-agree" name="agree" required><span class="check__box" aria-hidden="true"></span><span>개인정보 수집·이용에 동의해요 <b>(필수)</b></span></label>
+        <details class="agree__more">
+          <summary>내용 보기</summary>
+          <ul>
+            <li><b>수집 항목</b> 이름, 연락처, 성별, 생년월일·양음력, 태어난 시간, 고민 내용</li>
+            <li><b>이용 목적</b> 사주 풀이 신청 확인, 상담 안내 연락, 풀이 제공</li>
+            <li><b>보유 기간</b> 상담 완료 후 3개월 (법령에 따로 정한 경우 그 기간)</li>
+            <li>동의하지 않으실 수 있지만, 이 경우 신청이 어려워요.</li>
+          </ul>
+        </details>
+        <p class="err" data-for="agree"></p>
+      </div>
+
+      <button class="btn btn--gold btn--block" type="submit" id="submit">
+        <span class="btn__label">사주 풀이 신청하기</span>
+        <span class="btn__spin" aria-hidden="true"></span>
+      </button>
+      <p class="form__foot">신청 후 남겨 주신 번호로 연락드려요.</p>
+    </form>
+
+    <!-- 접수 완료 -->
+    <div class="done" id="done" hidden tabindex="-1">
+      <div class="done__seal" aria-hidden="true">律</div>
+      <h3>신청이 접수됐어요</h3>
+      <p><b id="doneName"></b>님의 여덟 글자를 잘 받았어요.<br>확인 후 남겨 주신 번호로 연락드릴게요.</p>
+      <a class="btn btn--ghost" id="doneKakao" href="#" target="_blank" rel="noopener">카카오톡으로 문의하기</a>
+    </div>
+  </section>
+
+  <!-- 자주 묻는 질문 -->
+  <section class="sec faq">
+    <p class="eyebrow reveal">자주 묻는 질문</p>
+    <h2 class="title reveal">궁금한 점</h2>
+    <div class="faqlist">
+      <details class="reveal"><summary>태어난 시간을 몰라도 되나요?</summary><p>네, ‘모름’을 고르시면 돼요. 시간을 아시면 더 자세하게 볼 수 있어요.</p></details>
+      <details class="reveal"><summary>음력 생일만 알아요.</summary><p>‘음력’을 고르고 그대로 적어 주세요. 윤달에 태어나셨다면 ‘음력 윤달’을 골라 주세요.</p></details>
+      <details class="reveal"><summary>신청하면 바로 비용이 나가나요?</summary><p>아니요. 신청서를 확인한 뒤 남겨 주신 번호로 안내를 먼저 드려요.</p></details>
+      <details class="reveal"><summary>제 정보는 안전한가요?</summary><p>신청 정보는 상담 목적으로만 쓰고, 관리자만 볼 수 있게 보관해요. 상담이 끝나면 3개월 안에 지워요.</p></details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="logo logo--foot" aria-hidden="true"><span class="logo__word"><b>삶의</b><b>운율</b></span><span class="seal">律</span></div>
+  <p class="foot__brand">삶의운율은 오마이샵23에서 운영하는 서비스입니다.</p>
+  <dl class="foot__info">
+    <div><dt>상호</dt><dd>오마이샵23</dd></div>
+    <div><dt>대표</dt><dd>김민성</dd></div>
+    <div><dt>사업자등록번호</dt><dd>117-13-93447</dd></div>
+    <div><dt>통신판매업</dt><dd>제2025-서울강서-2005호</dd></div>
+    <div><dt>주소</dt><dd>서울 강서구 강서로47길 165, 9층</dd></div>
+    <div><dt>전화</dt><dd><a href="tel:07080804537">070-8080-4537</a></dd></div>
+    <div><dt>이메일</dt><dd><a href="mailto:lifemind810@gmail.com">lifemind810@gmail.com</a></dd></div>
+  </dl>
+  <p class="foot__note">사주 풀이는 삶을 돌아보는 참고 자료이며, 중요한 결정은 본인의 판단으로 해 주세요.</p>
+  <p class="foot__copy">© <span id="year"></span> 삶의운율</p>
+</footer>
+
+<!-- 아래 고정 버튼 (모바일) -->
+<div class="dock" id="dock">
+  <a class="dock__kakao" id="kakao" href="#" target="_blank" rel="noopener" aria-label="카카오톡 문의">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-5 0-9 3.1-9 7 0 2.5 1.7 4.7 4.2 5.9l-.9 3.4c-.1.3.3.6.6.4l4-2.6h1.1c5 0 9-3.1 9-7s-4-7.1-9-7.1z"/></svg>
+  </a>
+  <a class="btn btn--gold dock__btn" href="#apply">내 사주 풀이 신청하기</a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/config.js"></script>
+<script src="/landing.js"></script>
+</body>
+</html>
