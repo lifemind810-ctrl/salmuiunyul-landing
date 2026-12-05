@@ -215,7 +215,8 @@
     const blob = new Blob(['\ufeff' + [head.map(esc).join(','), ...lines].join('\r\n')], { type: 'text/csv;charset=utf-8' });
     const a = el('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `삶의운율_신청목록_${new Date().toISOString().slice(0, 10)}.csv`;
+    const now = new Date();
+    a.download = `삶의운율_신청목록_${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}.csv`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   });
